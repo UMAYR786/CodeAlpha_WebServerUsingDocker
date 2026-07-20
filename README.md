@@ -124,6 +124,8 @@ Example:
 screenshots/homepage.png
 ```
 <img width="1920" height="1080" alt="Screenshot (70)" src="https://github.com/user-attachments/assets/a86c1122-fc12-4f69-a8f9-f5963b09cf0d" />
+<img width="1920" height="1080" alt="Docker container" src="https://github.com/user-attachments/assets/fa902351-b36d-4f44-bcf8-76d723c1f8ca" />
+<img width="1920" height="1080" alt="docker ps" src="https://github.com/user-attachments/assets/78e2d963-71cf-48e6-8e9d-58568c8380bf" />
 
 ---
 
