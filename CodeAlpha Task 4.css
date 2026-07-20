@@ -1,0 +1,215 @@
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    background: linear-gradient(135deg, #0d1117, #131a24);
+    color: #e6edf3;
+    line-height: 1.6;
+    padding: 30px 15px;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* ===== Header ===== */
+header {
+    text-align: center;
+    padding: 25px;
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 14px;
+}
+
+header h1 {
+    font-size: 1.9rem;
+    color: #58a6ff;
+    margin-bottom: 8px;
+}
+
+header h2 {
+    font-size: 1.2rem;
+    color: #a5d6ff;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+header h3 {
+    font-size: 0.95rem;
+    color: #8b949e;
+    font-weight: 400;
+}
+
+/* ===== Generic Section Card ===== */
+section {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 14px;
+    padding: 22px 25px;
+}
+
+section h2 {
+    font-size: 1.15rem;
+    color: #79c0ff;
+    margin-bottom: 12px;
+}
+
+/* ===== Status Card ===== */
+.status-card {
+    text-align: center;
+    border-left: 4px solid #3fb950;
+}
+
+.status-card p {
+    font-size: 0.95rem;
+    color: #c9d1d9;
+}
+
+.status-card p strong {
+    color: #3fb950;
+    font-size: 1.1rem;
+}
+
+/* ===== About ===== */
+.about p {
+    color: #c9d1d9;
+    font-size: 0.95rem;
+}
+
+/* ===== Features / Objectives ===== */
+.features {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.feature {
+    background-color: #0d1117;
+    border-left: 3px solid #2f81f7;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 0.92rem;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.feature:hover {
+    background-color: #1c2333;
+    transform: translateX(4px);
+}
+
+/* ===== Tech Stack ===== */
+.tech-stack ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tech-stack li {
+    background-color: #0d1117;
+    border: 1px solid #30363d;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 0.88rem;
+    color: #c9d1d9;
+}
+
+/* ===== Images ===== */
+.images {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.images img {
+    max-width: 220px;
+    height: auto;
+    background-color: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 10px;
+    padding: 12px;
+    object-fit: contain;
+}
+
+/* ===== Datetime ===== */
+.datetime {
+    text-align: center;
+}
+
+#clock {
+    font-size: 1.3rem;
+    color: #58a6ff;
+    margin-top: 5px;
+    letter-spacing: 1px;
+}
+
+/* ===== Buttons ===== */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    background: none;
+    border: none;
+    padding: 5px;
+}
+
+.buttons a {
+    text-decoration: none;
+    background-color: #238636;
+    color: #ffffff;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.buttons a:last-child {
+    background-color: #1f6feb;
+}
+
+.buttons a:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+}
+
+/* ===== Footer ===== */
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #8b949e;
+    font-size: 0.85rem;
+    border-top: 1px solid #30363d;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .images img {
+        max-width: 45%;
+    }
+
+    .buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .buttons a {
+        width: 80%;
+        text-align: center;
+    }
+}
