@@ -32,9 +32,11 @@ This project showcases the fundamentals of Docker, web server deployment, and Gi
 ```
 CodeAlpha_WebServerUsingDocker/
 │── index.html
-│── style.css
-│── script.js
+│── CodeAlpha Task 4.css
+│── CodeAlpha Task 4.js
 │── Assets/
+│── Screenshots/
+│── docker file.md
 │── README.md
 ```
 
